@@ -32,8 +32,8 @@ export const friendsConfig: FriendLink[] = [
 		enabled: true, // 是否启用
 	},
 	{
-		title: "天御千云",
-		imgurl: "https://i1.hdslb.com/bfs/face/ebbc983bcc597e4d883a02c45d85f78c3cf9c1c8.jpg@168w_168h_1c.webp",
+		title: "天御千云Jormungandr",
+		imgurl: "https://i1.hdslb.com/bfs/face/e5d07574f220168c40cd51684629630fa4a0d1a7.jpg@128w_128h_1c_1s.webp",
 		desc: "一个 Minecraft & 三角洲博主，偶尔也弹弹钢琴。",
 		siteurl: "https://space.bilibili.com/3546898069719530",
 		tags: ["Friends"],
@@ -43,7 +43,7 @@ export const friendsConfig: FriendLink[] = [
 	{
 		title: "天云服务器",
 		imgurl: "https://p.qlogo.cn/gh/1059786518/1059786518/",
-		desc: "Fabric MC 创造建筑服。By 天御千云",
+		desc: "Fabric MC 创造建筑服，由 天御千云 管理。",
 		siteurl: "https://qm.qq.com/q/LfdlwM8uoQ",
 		tags: ["Minecraft"],
 		weight: 8, // 权重，数字越大排序越靠前
@@ -52,7 +52,7 @@ export const friendsConfig: FriendLink[] = [
 	{
 		title: "水林服务器",
 		imgurl: "https://p.qlogo.cn/gh/1021479032/1021479032/",
-		desc: "1.20.1 MTR4 铁路服务器。By Xzops",
+		desc: "1.20.1 MTR4 铁路服务器，由 Xzops 管理。",
 		siteurl: "https://qm.qq.com/q/IU4h8u1hUk",
 		tags: ["Minecraft"],
 		weight: 7, // 权重，数字越大排序越靠前
