@@ -14,31 +14,31 @@ category: 输入法
 
 ## 使用原因
 
-我第一次接触到 Rime 输入法是在一年前刷B站时刷到的，那时我才刚开始学习双拼，对输入法的了解还仅限于搜狗输入法:spoiler[（不得不说搜狗广告是真多）]。
+我第一次接触到 Rime 输入法是在一年前刷B站时刷到的，那时我才刚开始学习双拼，对输入法的了解还仅限于搜狗输入法。搜狗输入的广告多，使用体验很不理想。
 
 我被视频中介绍的无广告、高自定义度吸引了，立刻就准备下载下来试试。
 
-## 下载安装
+## 下载
 
 Rime 只是一个输入法引擎，他在不同平台有不同的应用。比如 Windows 端是小狼毫，macOS 端是鼠须管，有些系统甚至有多个应用。
 
-先打开[下载页面](https://rime.im/download/)，然后根据自己的系统选择对应的版本，目前仅支持 Windows、macOS、Linux、Android（也支持 HarmonyOS NEXT 移动端，请在“应用市场”中搜索“超越输入法”下载安装）。
+先打开[下载页面](https://rime.im/download/)，然后根据自己的系统选择对应的版本，目前支持 Windows、macOS、Linux、Android。
 
 然后下载即可。因为是从 GitHub 下载的，国内访问可能不是那么顺畅。可以使用 [Watt Toolkit](https://steampp.net/) 加速访问，并使用多线程下载器（如 [AB Download Manager](https://abdownloadmanager.com/#download)）下载。
 
-### Windows
+另外，iOS 请在“App Store”搜索“仓输入法”安装，HarmonyOS 5+ 移动端请在“应用市场”中搜索“超越输入法”安装。
 
-下载完成后双击打开，安装。按照提示设置语言等。完成后切换到 Rime 输入法，按 Ctrl+` 或 F4 打开方案选单，选择“朙月拼音·简化字”。
+## 安装 & 使用
 
-另外，还可以在设置 > 时间和语言 > 输入 > 高级键盘设置 > 替代默认输入法（Windows 11）或设置 > 时间和语言 > 语言 > 相关设置 > 高级键盘设置>替代默认输入法（Windows 10）中将小狼毫设为默认输入法。
+由于我只使用过一部分操作系统，在本文中无法涵盖所有平台的使用方法。如果需要了解其他平台的使用方法，可以自行上网搜索。
 
-### macOS
+### 小狼毫（Windows）
 
-由于本人没有使用过 macOS，具体操作方法可以自行上网查询。
+下载完成后双击打开，安装。按照提示设置语言等。完成后切换到 小狼毫 输入法，按 Ctrl+` 或 F4 打开方案选单，选择“朙月拼音·简化字”。
 
-请在 [下载页面](https://rime.im/download/) 选择“鼠须管”。
+另外，还可以在设置 > 时间和语言 > 输入 > 高级键盘设置 > 替代默认输入法（Windows 11）或设置 > 时间和语言 > 语言 > 相关设置 > 高级键盘设置 > 替代默认输入法（Windows 10）中将小狼毫设为默认输入法。
 
-### Linux
+### fcitx5-rime（Linux）
 
 > [!TIP]
 > 以下内容适用于基于 Debian 的 Linux 发行版，其他发行版的操作方法（如包管理器命令）可能有所不同。
@@ -58,10 +58,10 @@ sudo apt remove --purge fcitx4*
 sudo apt autoremove
 ```
 
-安装 fcitx5 本体及必装组件：
+安装 fcitx5 本体及基本组件：
 
 ```bash
-sudo apt install fcitx5 fcitx5-configtool fcitx5-gtk fcitx5-qt fcitx5-chinese-addons
+sudo apt install fcitx5 fcitx5-gtk fcitx5-qt fcitx5-configtool fcitx5-chinese-addons
 ```
 
 然后添加 Rime 插件：
