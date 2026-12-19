@@ -5,14 +5,14 @@ export const announcementConfig: AnnouncementConfig = {
 	title: "",
 
 	// 公告内容
-	content: "欢迎来到我的博客！",
+	content: "由于未备案域名在福建无法访问，将在半年内逐步弃用 blog.fblaze62.top 域名，改为使用 fbblog.pages.dev。",
 
 	// 是否允许用户关闭公告
 	closable: true,
 
 	link: {
 		// 启用链接
-		enable: true,
+		enable: false,
 		// 链接文本
 		text: "了解更多",
 		// 链接 URL
