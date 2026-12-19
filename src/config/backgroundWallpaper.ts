@@ -173,7 +173,7 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 				{
 					name: "Email",
 					icon: "fa7-solid:envelope",
-					url: "mailto:hi@fblaze62.top",
+					url: "mailto:feablaze@outlook.com",
 					showName: false,
 				},
 				{
